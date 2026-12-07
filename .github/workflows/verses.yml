@@ -9,10 +9,6 @@ name: Fetch verse texts
 #            shown under the verse only with #tafsir=1. Copy the three fields into assets/shared/verses.json.
 on:
   workflow_dispatch:
-  push:
-    branches: [master, content]
-    paths: ['.github/tools/fetch_verses.py']
-
 permissions:
   contents: write
 
