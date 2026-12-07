@@ -5,9 +5,6 @@ name: Update screen (rendered, before and after)
 # are published to the data-screens branch (shots/<branch>/{update,setup}/{before,after}, never the pushed branch) when the pushed commit's message says «[shots]»
 # (the artifact is a zip not every reader can fetch); .github/screens/publish_shots.sh says how.
 on:
-  push:
-    branches: ['work/update-ui', 'work/fix-182']
-    paths: ['android/**', '.github/workflows/update-shots.yml', '.github/screens/update_*', 'i18n/**']
   workflow_dispatch:
 
 permissions:
