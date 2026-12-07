@@ -7,8 +7,6 @@ name: Remote on Android 8
 #   git push origin X:refs/heads/work/auto-round-$(git rev-parse --short X)
 
 on:
-  push:
-    branches: ['work/auto-round-*']
   workflow_dispatch:
     inputs:
       ref:
