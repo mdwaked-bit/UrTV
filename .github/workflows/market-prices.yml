@@ -11,19 +11,6 @@ name: Market prices
 # the US stocks Yahoo did not answer; check Stooq's terms before turning it on; it has no Tadawul).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0,20,40 7-11 * * 0-4'
-    - cron: '0 12 * * 0-4'
-    - cron: '0,20,40 13-20 * * 1-5'
-    - cron: '0 21 * * 1-5'
-    - cron: '7,37 * * * *'
-  push:
-    branches: [master, next]
-    paths:
-      - '.github/tools/market_prices.py'
-      - '.github/tools/market_loop.sh'
-      - '.github/workflows/market-prices.yml'
-
 permissions:
   contents: write
 
