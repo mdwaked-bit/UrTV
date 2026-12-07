@@ -4,12 +4,6 @@ name: Globecast probe
 # and free of tokens (.github/tools/globecast_probe.py)? The report goes to the data-globecast-probe branch. Nothing in the apps uses them.
 on:
   workflow_dispatch:
-  push:
-    branches: ['work/**']
-    paths:
-      - '.github/tools/globecast_probe.py'
-      - '.github/workflows/globecast-probe.yml'
-
 permissions:
   contents: write
 
