@@ -18,18 +18,6 @@ on:
         description: 'Check every team again, not only new and renamed ones'
         type: boolean
         default: false
-  schedule:
-    - cron: '17 3 1 * *'
-  push:
-    branches: [master, next]
-    paths:
-      - '.github/tools/team_ids.py'
-      - '.github/tools/saudi-clubs-ar.json'
-      - '.github/tools/teams-cache.json'
-      - '.github/workflows/team-ids.yml'
-      - 'assets/shared/teams-ar.json'
-      - 'android/app/src/main/java/sa/urtv/screensaver/Prefs.java'
-
 permissions:
   contents: write
 
