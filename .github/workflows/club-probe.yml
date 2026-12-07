@@ -5,12 +5,6 @@ name: Club probe
 # changes. By hand, or when its own files change on a work branch.
 on:
   workflow_dispatch:
-  push:
-    branches: ['work/**']
-    paths:
-      - '.github/tools/club_probe.py'
-      - '.github/workflows/club-probe.yml'
-
 permissions:
   contents: write
 
