@@ -2,10 +2,6 @@ name: Fetch photos
 
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths: ['.github/tools/fetch_photos.py', '.github/tools/unsplash-picks.json']
-
 permissions:
   contents: write
 
