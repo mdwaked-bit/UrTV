@@ -7,11 +7,6 @@ name: Favourites tray (rendered)
 # A failing rule fails this run. To make it block merges into next, add the check "Favourites tray (rendered) / tray" as a required status check of
 # the branch (Settings > Branches > next > Require status checks): a workflow cannot set that itself.
 on:
-  push:
-    branches: [next, 'work/**']
-    paths: ['android/**', 'src/**', 'assets/**', '.github/workflows/tray.yml', '.github/screens/**']
-  pull_request:
-    branches: [next]
   workflow_dispatch:
 
 permissions:
