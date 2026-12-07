@@ -4,10 +4,6 @@ name: Verify the Uthmani Quran text
 # QPC Hafs text and pushes the report (and a corrected copy, if anything differs) to the data-quran-verify branch.
 on:
   workflow_dispatch:
-  push:
-    branches: [master, next, content, work/quran-verify]
-    paths: ['.github/tools/verify_uthmani.py', '.github/workflows/quran-verify.yml', 'assets/shared/verses.json', 'assets/shared/adhkar.json', 'assets/fonts/UthmanicHafs-v30.woff2']
-
 permissions:
   contents: write
 
