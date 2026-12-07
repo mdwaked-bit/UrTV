@@ -8,14 +8,6 @@ name: Games data (quiz bank and every game's data)
 # branch, so run it by hand (Run workflow) once it is on next.
 on:
   workflow_dispatch:
-  push:
-    branches: [work/games-data, next]
-    paths:
-      - 'games/**'
-      - '.github/tools/make_quiz_bank.py'
-      - '.github/tools/make_games_data.py'
-      - '.github/workflows/quiz-bank.yml'
-
 permissions:
   contents: write
 
