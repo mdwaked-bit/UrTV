@@ -6,9 +6,6 @@ name: Screens
 # The script that takes them is .github/screens/shoot.sh; a shot that cannot be taken is skipped, never fails the run.
 
 on:
-  push:
-    branches: [work/design]
-    paths: ['android/**', 'src/**', 'assets/**', '.github/workflows/screens.yml', '.github/screens/**']
   workflow_dispatch:
 
 permissions:
