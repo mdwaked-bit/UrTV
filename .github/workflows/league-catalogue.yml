@@ -6,14 +6,6 @@ name: League catalogue
 # change (a work branch too, so a change shows its data at once).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '41 2 * * 3'
-  push:
-    branches: [master, next, 'work/**']
-    paths:
-      - '.github/tools/league_catalogue.py'
-      - '.github/workflows/league-catalogue.yml'
-
 permissions:
   contents: write
 
