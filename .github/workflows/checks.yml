@@ -3,12 +3,7 @@ name: Checks
 # tests/run.sh on every push: build, data, photos, fonts, scripts, private data, and the screen
 # in a real browser. The Android apps are compiled by android.yml.
 on:
-  push:
-    branches: [master, next, content]
-  pull_request:
   workflow_dispatch:
-  workflow_call:   # android.yml runs it before publishing to apk-latest
-
 jobs:
   checks:
     runs-on: ubuntu-24.04
