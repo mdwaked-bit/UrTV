@@ -4,12 +4,6 @@ name: Catalogue probe
 # every competition. The report goes to the data-catalogue-probe branch. Nothing in the apps changes.
 on:
   workflow_dispatch:
-  push:
-    branches: ['work/**']
-    paths:
-      - '.github/tools/catalogue_probe.py'
-      - '.github/workflows/catalogue-probe.yml'
-
 permissions:
   contents: write
 
